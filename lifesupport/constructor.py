@@ -1,6 +1,6 @@
 # Imports
-from model import Crewmate, Module, Door
-from power_fuel import PowerFuel
+from lifesupport.model import Crewmate, Module, Door
+from lifesupport.power_fuel import PowerFuel
 import random
 
 """
@@ -79,8 +79,9 @@ power.weight()
 # Power system emergency battery satus randomized before every simulation
 power.emergency_battery_change(random.uniform(0.99, 1.01))
 
-# Ship Constructor print Data
-if constructor_print:
+
+def print_constructor_data():
+    """Print ship constructor data."""
     print('=======================================')
     print('SPACESHIP: ', power.name)
     print('=======================================')
@@ -102,3 +103,8 @@ if constructor_print:
     print('no.   Belongs to      Adjacent to')
     for i in doors:
         print(str(i.door_id) + '\t\t' + i.belongs_to + '\t\t\t' + i.adjacent_to)
+
+
+# Print constructor data only if this module is run directly or if constructor_print is True
+if __name__ == '__main__' or constructor_print:
+    print_constructor_data()

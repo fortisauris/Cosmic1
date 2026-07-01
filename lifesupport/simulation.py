@@ -2,7 +2,7 @@
 import time
 import random
 import math
-from constructor import power, modules, doors
+from lifesupport.constructor import power, modules, doors
 
 # Settings
 simulation_speed = 1        # set the simulation "tick" speed in seconds, default = 1
@@ -98,13 +98,13 @@ while True:             # infinite loop for simulation purposes
                 print("________________________")
                 print('Module no.' + str(i) + '  ' + modules[i].name)
                 print(".......................")
-                print('{:.2f}'.format(modules[i].air_sensors(0)) + '\t\t°C')
+                print('{:.2f}'.format(modules[i].air_sensors(0)) + '\t\t\u00b0C')
                 print('{:.2f}'.format(modules[i].air_sensors(1)) + '\t\t% H2O')
                 print('{:.2f}'.format(modules[i].air_sensors(2)) + '\t\thPa')
                 print('{:.2f}'.format(modules[i].air_sensors(3)) + '\t\t% O2')
                 print('{:.2f}'.format(modules[i].air_sensors(4)) + '\t\t% CO2')
                 print('{:.2f}'.format(modules[i].air_sensors(5)) + '\t\t% NO2')
-                print('{:.2f}'.format(modules[i].air_sensors(6)) + '\t\tμSv/h')
+                print('{:.2f}'.format(modules[i].air_sensors(6)) + '\t\t\u03bcSv/h')
                 if modules[i].fire_sensors(): print("FAC status: FIRE !!!")
                 else: print("FAC status: OK")
             print('____DOORS____')
