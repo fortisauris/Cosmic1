@@ -1,4 +1,5 @@
 import time
+
 def log_init():
     try:
         f = open(file='com.log', mode='r', encoding='ascii')
@@ -6,9 +7,8 @@ def log_init():
     except FileNotFoundError:
         f = open(file='com.log', mode='w', encoding='ascii')
         f.write(f'LOG INIT START AT {str(time.time())} \n')
-        f.close
+        f.close()
         return
-
 
 
 def write_on_send(raw_msg: tuple):

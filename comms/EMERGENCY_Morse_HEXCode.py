@@ -11,7 +11,7 @@ communication with Morse Code via terminal in hexadecimal codes 00-ff.
 ## Deep Space Network - Laser Communications Relay - Infrared Laser Com
 '''
 import time
-from COM_LOG import *
+from comms.COM_LOG import *
 
 
 
